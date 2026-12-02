@@ -116,7 +116,7 @@ It serves as a home for new technical experiments and a curated entry point to s
 
 ### Personal website
 
-** ** (coming soon)
+[wilfrid.net](wilfrid.net)
 
 Professional portfolio, technical articles, and interactive demonstrations.
 
